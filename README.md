@@ -14,6 +14,17 @@
 
 </div>
 
+## Gameplay Demo 📸
+
+<div align="center">
+  <img src="screenshots/menu.png" width="45%" alt="Main Menu">
+  <img src="screenshots/gameplay_1.png" width="45%" alt="Gameplay">
+</div>
+<div align="center">
+  <img src="screenshots/customize.png" width="45%" alt="Customization">
+  <img src="screenshots/gameover.png" width="45%" alt="Game Over">
+</div>
+
 ---
 
 ## Overview 🚀
@@ -49,7 +60,7 @@ Get up and running in seconds. And yes, it works on Windows, Mac, and Linux.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/pong-pygame.git
+git clone https://github.com/Mbausam/Pong-Remastered
 cd pong-pygame
 
 # 2. Create a virtual environment (Optional but Recommended)
